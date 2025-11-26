@@ -1,0 +1,2 @@
+# gestionconfiguracion
+confi
